@@ -2,7 +2,7 @@
 
 I’m an AI engineer and economist from João Pessoa, Brazil. I lead the data, AI and product team at Santana Inteligência Política while pursuing a master’s in Economics with Data Science at the University of Alicante.
 
-[Which comments need a large language model?](https://v1torres.dev/lab/sip-stance) We trained a smaller model on political comments in Portuguese. That cut the share sent to an LLM for sentiment analysis from 8.1% to 2.3%.
+[Which comments need a large language model?](https://v1torres.dev/lab/sip-stance) About a third of comments used to go to an LLM for sentiment analysis. We fine-tuned a smaller model on political comments in Portuguese, then retrained it on the LLM’s own corrections. Now 2.3% do.
 
 ### Selected work
 
